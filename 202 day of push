@@ -1,0 +1,20 @@
+a = []
+b = []
+
+n = int(input("Enter number of elements in first list: "))
+
+for i in range(n):
+    x = int(input("Enter element: "))
+    a.append(x)
+
+m = int(input("Enter number of elements in second list: "))
+
+for i in range(m):
+    x = int(input("Enter element: "))
+    b.append(x)
+
+c = a + b
+
+print("First list:", a)
+print("Second list:", b)
+print("Merged list:", c)
