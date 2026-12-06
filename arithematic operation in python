@@ -1,0 +1,26 @@
+#performing arthematic operations like(addtion,subtration,multiplication,division) using functions
+from random import choice
+
+
+print("Arithmetic Operations")
+print("ADDITION")
+print("SUBTRACTION")
+print("MULTIPLICATION")
+print("DIVISION")
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+print("enter the choice to be selected 1/2/3/4\n: ")
+if choice==1 or choice==2 or choice==3 or choice==4:
+    
+    if choice== 1:
+        print(num1,"+",num2,"=",num1+num2)
+    elif choice== 2:
+        print(num1,"-",num2,"=",num1-num2)
+    elif choice== 3:
+        print(num1,"*",num2,"=",num1*num2)
+    elif choice== 4:
+        num2 !=0
+        print(num1,"/",num2,"=",num1/num2)
+else:
+    print("invalid input")
+
