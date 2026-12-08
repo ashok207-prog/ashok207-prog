@@ -1,0 +1,13 @@
+numbers = [10, 25, 5, 40, 30]
+
+largest = float('-inf')
+second = float('-inf')
+
+for n in numbers:
+    if n > largest:
+        second = largest
+        largest = n
+    elif n > second and n != largest:
+        second = n
+
+print("Second largest number is:", second)
