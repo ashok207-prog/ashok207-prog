@@ -1,0 +1,13 @@
+while True:
+    num = int(input("Enter the number: "))
+    print("multiplicative table of", num, "is:")
+    for i in range (1, 21):
+        print(num,"*",i,"=",num*i)
+    choice = input("do you want to continue? yes/no\n")
+    if choice == "yes":
+            continue
+    elif choice =="no":
+            print("exiting from the program")
+            break
+    else:
+            print("invalid input,exiting from the program")
