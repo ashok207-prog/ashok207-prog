@@ -1,0 +1,11 @@
+f = open("sample.txt", "r")
+
+data = f.read()
+
+lines = data.splitlines()
+characters = len(data)
+
+print("Number of lines:", len(lines))
+print("Number of characters:", characters)
+
+f.close()
