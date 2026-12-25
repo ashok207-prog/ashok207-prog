@@ -1,0 +1,19 @@
+def armstrong(n):
+    temp = n
+    total = 0
+    power = len(str(n))
+
+    while n > 0:
+        digit = n % 10
+        total = total + digit ** power
+        n = n // 10
+
+    if total == temp:
+        print(temp, "is an Armstrong number")
+    else:
+        print(temp, "is not an Armstrong number")
+
+
+num = int(input("Enter a number: "))
+
+armstrong(num)
