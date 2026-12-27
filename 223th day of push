@@ -1,0 +1,8 @@
+def count_characters(string):
+char_count=1)
+for char in string:
+char_count[char] = char_count.get(char, θ)+1
+return char_count
+input_string = input("Enter a string:")result =count_characters(input_ string)print("Character frequency:")
+for char, count in result.items()：
+print(char, ":", count)
