@@ -1,0 +1,8 @@
+def power(a, b):
+    result = a ** b
+    return result
+
+num = int(input("Enter a number: "))
+exp = int(input("Enter the power: "))
+
+print("Answer:", power(num, exp))
