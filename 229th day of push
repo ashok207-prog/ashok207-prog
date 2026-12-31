@@ -1,0 +1,11 @@
+def square_sum(n):
+    total = 0
+
+    for i in range(1, n + 1):
+        total = total + i * i
+
+    return total
+
+num = int(input("Enter a number: "))
+
+print("Sum of squares:", square_sum(num))
