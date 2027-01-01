@@ -1,0 +1,12 @@
+def perfect_square(n):
+    for i in range(n + 1):
+        if i * i == n:
+            return True
+    return False
+
+num = int(input("Enter a number: "))
+
+if perfect_square(num):
+    print("Perfect Square")
+else:
+    print("Not a Perfect Square")
